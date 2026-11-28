@@ -559,3 +559,10 @@ verification_date,location,station_code,actual_high_c,provider_id,agency,model,f
 2026-11-26,Toronto Pearson International Airport,YYZ,6.7,jma_gsm,Japan Meteorological Agency,GSM,3.8,-2.9,2.9,Fair,5,2026-11-25T16:12:43-05:00,day1_1600_local_v2,2026-11-27T12:20:50-05:00
 2026-11-26,Toronto Pearson International Airport,YYZ,6.7,eccc_gem,Environment and Climate Change Canada,GEM Seamless,3.7,-3.0,3.0,Fair,6,2026-11-25T16:12:43-05:00,day1_1600_local_v2,2026-11-27T12:20:50-05:00
 2026-11-26,Toronto Pearson International Airport,YYZ,6.7,ecmwf_ifs,ECMWF,IFS,2.7,-4.0,4.0,Poor,7,2026-11-25T16:12:43-05:00,day1_1600_local_v2,2026-11-27T12:20:50-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,noaa_gfs,NOAA,GFS,4.4,-0.1,0.1,Excellent,1,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,open_meteo_best_match,Open-Meteo,Best Match,4.4,-0.1,0.1,Excellent,1,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,dwd_icon,Deutscher Wetterdienst,ICON Global,3.9,-0.6,0.6,Very good,3,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,eccc_gem,Environment and Climate Change Canada,GEM Seamless,3.4,-1.1,1.1,Good,4,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,jma_gsm,Japan Meteorological Agency,GSM,3.1,-1.4,1.4,Good,5,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,ecmwf_ifs,ECMWF,IFS,2.0,-2.5,2.5,Fair,6,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
+2026-11-27,Toronto Pearson International Airport,YYZ,4.5,meteofrance_arpege,Météo-France,ARPEGE World,1.6,-2.9,2.9,Fair,7,2026-11-26T16:12:18-05:00,day1_1600_local_v2,2026-11-28T12:20:23-05:00
