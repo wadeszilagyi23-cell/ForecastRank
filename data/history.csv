@@ -790,3 +790,10 @@ verification_date,location,station_code,actual_high_c,provider_id,agency,model,f
 2026-12-29,Toronto Pearson International Airport,YYZ,5.3,ecmwf_ifs,ECMWF,IFS,2.9,-2.4,2.4,Fair,5,2026-12-28T16:10:30-05:00,day1_1600_local_v2,2026-12-30T12:20:28-05:00
 2026-12-29,Toronto Pearson International Airport,YYZ,5.3,dwd_icon,Deutscher Wetterdienst,ICON Global,2.7,-2.6,2.6,Fair,6,2026-12-28T16:10:30-05:00,day1_1600_local_v2,2026-12-30T12:20:28-05:00
 2026-12-29,Toronto Pearson International Airport,YYZ,5.3,jma_gsm,Japan Meteorological Agency,GSM,1.8,-3.5,3.5,Poor,7,2026-12-28T16:10:30-05:00,day1_1600_local_v2,2026-12-30T12:20:28-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,noaa_gfs,NOAA,GFS,4.2,-1.0,1.0,Very good,1,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,open_meteo_best_match,Open-Meteo,Best Match,4.2,-1.0,1.0,Very good,1,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,dwd_icon,Deutscher Wetterdienst,ICON Global,3.4,-1.8,1.8,Good,3,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,meteofrance_arpege,Météo-France,ARPEGE World,3.3,-1.9,1.9,Good,4,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,ecmwf_ifs,ECMWF,IFS,2.7,-2.5,2.5,Fair,5,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,eccc_gem,Environment and Climate Change Canada,GEM Seamless,2.7,-2.5,2.5,Fair,5,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
+2026-12-30,Toronto Pearson International Airport,YYZ,5.2,jma_gsm,Japan Meteorological Agency,GSM,1.0,-4.2,4.2,Poor,7,2026-12-29T16:10:36-05:00,day1_1600_local_v2,2026-12-31T12:20:22-05:00
